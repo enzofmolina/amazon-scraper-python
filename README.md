@@ -12,7 +12,7 @@ Os dados são salvos automaticamente em `data/data_amazon.json`.
 
 ---
 
-## 🚀 Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - Python 3
 - Selenium WebDriver
@@ -21,7 +21,7 @@ Os dados são salvos automaticamente em `data/data_amazon.json`.
 
 ---
 
-## 📦 Instalação
+## Instalação
 
 Clone o repositório:
 
